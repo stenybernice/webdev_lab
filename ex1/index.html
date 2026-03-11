@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Sports Tournament Registration Portal</title>
+    <!-- Link the external CSS stylesheet -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        /* The previous inline styles were kept for layout purposes, but the theme is in the external file. */
+        body {
+            font-family: sans-serif;
+            text-align: center; /* Center-aligns all text and inline elements by default */
+            max-width: 800px; /* Increased max-width for better look */
+            margin: 0 auto; /* Centers the body container itself on the page */
+        }
+        header, section, form, p {
+            text-align: center; /* Ensure sections stay centered */
+        }
+        img, video, audio {
+            display: block; /* Allows margin: auto to work */
+            margin: 0 auto; /* Centers block-level media elements */
+            max-width: 100%; /* Ensures responsiveness */
+            height: auto;
+        }
+        /* Styling for form elements to make them look uniform when centered */
+        input, select, textarea, button {
+            margin: 5px auto; /* Centers form inputs */
+            display: block;
+            width: 80%; /* Sets a consistent width for inputs */
+            padding: 8px;
+            box-sizing: border-box; /* Ensures padding doesn't affect width calculation */
+        }
+        label {
+            display: block; /* Makes labels stack above inputs */
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        /* Adjust radio button labels to display inline again for usability */
+        input[type="radio"] {
+            display: inline-block;
+            width: auto;
+            margin-right: 5px;
+        }
+        label[for="solo"], label[for="team"] {
+            display: inline;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TC01: Page Structure -->
+    <header>
+        <h1> Gam3ry : Global E-Sports Championship 2026</h1>
+        <!-- TC02: Image Media (Assuming 'banner.jpg' is in the same folder) -->
+        <!-- Note: Local file paths like C:\... usually won't work in a web browser for security reasons. Make sure this image is in the same folder as your HTML/CSS files and just use the filename, e.g., "banner.jpg" -->
+        <img src="electronic-sports-competition-3d-illustration.jpg" alt="E-Sports Event Banner">
+    </header>
+
+    <hr>
+
+    <!-- TC03: Video Media -->
+    <section>
+        <h2>Tournament Trailer</h2>
+        <video controls width="400">
+            <source src="promo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- TC04: Audio Media -->
+    <section>
+        <h2>Intro Music & Commentary</h2>
+        <audio controls>
+            <source src="intro.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <hr>
+
+    <!-- TC05 - TC09: Registration Form -->
+    <section>
+        <h2>Player Registration Form</h2>
+        <form action="submit_form.php" method="POST">
+            
+            <!-- TC05: Basic Inputs (Text & Date) -->
+            <p>
+                <label for="name">Player Name (Gamer Tag):</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <p>
+                <label for="reg-date">Registration Date:</label>
+                <input type="date" id="reg-date" name="reg-date" required>
+            </p>
+
+            <!-- TC06: Email Validation -->
+            <p>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <!-- TC07: Selection Inputs (Radio & Dropdown) -->
+            <p>
+                <label>Participating Mode:</label><br>
+                <input type="radio" id="solo" name="mode" value="solo" checked>
+                <label for="solo">Solo Player</label>
+                <input type="radio" id="team" name="mode" value="team">
+                <label for="team">Team Entry</label>
+            </p>
+
+            <p>
+                <label for="game">Select Game Title:</label>
+                <select id="game" name="game">
+                    <option value="cs">Counter-Strike 2</option>
+                    <option value="dota">DOTA 2</option>
+                    <option value="valorant">Valorant</option>
+                    <option value="cod">Call of Duty</option>
+                    <option value="lol">League of Legends</option>
+                    <option value="fortnite">Fortnite</option>
+                </select>
+            </p>
+
+            <!-- TC08: Textarea (File Upload removed) -->
+            <p>
+                <label for="message">Team Members / Notes:</label>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            </p>
+
+            <!-- TC09: Form Submission -->
+            <p>
+                <button type="submit">Submit Registration</button>
+            </p>
+
+        </form>
+    </section>
+
+    <!-- TC10: Responsiveness & Integration -->
+    
+</body>
+</html>

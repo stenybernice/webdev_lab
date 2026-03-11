@@ -1,0 +1,124 @@
+/* Import Share Tech Mono for the entire site */
+@import url('https://fonts.googleapis.com');
+
+:root {
+    --bg-color: #05050a;
+    --text-color: #ffffff;
+    --neon-green: #00f0f8; /* Cool Neon Green for the Title */
+    --neon-purple: #9d00ff;
+    --neon-pink: #ff007a;
+    --border-color: #2c2c54;
+    --font-main: 'Share Tech Mono', monospace;
+}
+
+/* --- Global Theme Application --- */
+
+
+    body {
+    background: linear-gradient(180deg, #05050a 0%, #52118f 50%, #05050a 100%) no-repeat fixed;
+    min-height: 100vh;
+    
+    font-family: var(--font-main);
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 20px;
+
+    
+}
+
+
+
+
+h1 {
+    font-family: var(--font-main);
+    color: var(--neon-green);
+    font-weight: 700; /* Max visual weight */
+    -webkit-text-stroke: 1.5px var(--neon-green); 
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    /* VERY LOW GLOW: Just enough to make it pop */
+    text-shadow: 0 0 5px rgba(57, 255, 20, 0.4); 
+    margin: 30px 0;
+    letter-spacing: -0.5px;
+}
+
+/* Second titles stay Pink/Purple as requested */
+h2 {
+    font-family: var(--font-main);
+    color: var(--neon-pink);
+    font-weight: 700;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    text-shadow: none; /* No glow on h2 */
+}
+
+section {
+    background-color: #0f0f1f; 
+    margin: 25px 0;
+    padding: 25px;
+    border: 2px solid var(--neon-purple); /* Purple theme for sections */
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 40px 0;
+}
+
+/* --- Form and Input Styling: Pink/Purple --- */
+input, select, textarea {
+    background-color: #000000;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    padding: 12px;
+    font-family: var(--font-main);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border: 1px solid var(--neon-pink);
+}
+
+label {
+    color: var(--neon-pink);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: bold;
+    display: block;
+}
+
+/* Radio Labels: Keeping original request's styling */
+label[for="solo"], label[for="team"] {
+    display: inline;
+    color: #fff;
+    font-weight: normal;
+    text-transform: none;
+}
+
+/* --- SUBMIT BUTTON: Main Glow Element --- */
+button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    width: 80% !important;
+    background-color: var(--neon-purple);
+    color: white;
+    border: none;
+    font-family: var(--font-main);
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 0 20px var(--neon-purple); /* Strong glow */
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--neon-pink);
+    box-shadow: 0 0 25px var(--neon-pink);
+}
+
+/* Media styling - Purple theme */
+video, audio, img {
+    border: 2px solid var(--neon-purple);
+    margin: 20px auto;
+}
